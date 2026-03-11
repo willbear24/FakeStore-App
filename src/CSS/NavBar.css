@@ -1,0 +1,48 @@
+.custom-navbar .nav-brand,
+.custom-navbar .nav-item-link,
+.custom-navbar {
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.custom-navbar .nav-brand:hover,
+.custom-navbar .nav-item-link:hover {
+  font-weight: 600;
+  opacity: 0.85;
+}
+
+.custom-navbar .nav-item-link.active {
+  font-weight: 600;
+}
+
+.custom-navbar .cart-btn:hover {
+  font-weight: 600;
+  transform: translateY(-1px);
+  background-color: transparent !important;
+  color: inherit !important;
+  border-color: #212529 !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.custom-navbar .cart-btn:hover .cart-icon {
+  transform: scale(1.1);
+  transition: transform 0.3s ease-in-out;
+  
+}
+
+.custom-navbar .nav-brand {
+  display: inline-block;
+  transform-origin: center;
+}
+
+.custom-navbar .nav-brand:hover {
+  font-weight: 600;
+  opacity: 0.9;
+  transform: rotate(-2deg) scale(1.04);
+}
+
+.custom-navbar {
+  background-color: rgba(248, 249, 250, 0.6);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
